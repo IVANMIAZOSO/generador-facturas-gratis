@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generador de facturas gratis online para autónomos (PDF, sin registro)</title>
+<meta name="description" content="Crea facturas gratis en PDF con IVA y retención de IRPF, sin registrarte. Pensado para autónomos y freelancers en España. Tus datos no salen de tu navegador.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/generador-facturas-gratis/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Generador de facturas gratis online para autónomos (PDF, sin registro)">
+<meta property="og:description" content="Crea facturas gratis en PDF con IVA y retención de IRPF, sin registrarte. Pensado para autónomos y freelancers en España. Tus datos no salen de tu navegador.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/generador-facturas-gratis/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/generador-facturas-gratis/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador de facturas gratis", "url": "https://ivanmiazoso.github.io/generador-facturas-gratis/", "description": "Crea facturas gratis en PDF con IVA y retención de IRPF, sin registrarte. Pensado para autónomos y freelancers en España. Tus datos no salen de tu navegador.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es realmente gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Puedes crear y descargar todas las facturas que quieras sin registrarte. Los datos se guardan solo en tu navegador para que no tengas que volver a escribirlos."}}, {"@type": "Question", "name": "¿Cómo descargo la factura en PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa «Descargar PDF» y en el cuadro de impresión elige «Guardar como PDF» como destino."}}, {"@type": "Question", "name": "¿Qué datos debe tener una factura en España?", "acceptedAnswer": {"@type": "Answer", "text": "Número y serie, fecha de expedición, nombre o razón social, NIF y domicilio del emisor y del destinatario, descripción de las operaciones, base imponible, tipo y cuota de IVA, y la fecha de la operación si es distinta de la de expedición (Real Decreto 1619/2012)."}}, {"@type": "Question", "name": "¿Cuándo tengo que aplicar retención de IRPF?", "acceptedAnswer": {"@type": "Answer", "text": "Los profesionales (actividades del IAE de profesionales) aplican un 15% de retención cuando facturan a empresas o autónomos, o un 7% durante el año de alta y los dos siguientes. A particulares no se aplica retención."}}, {"@type": "Question", "name": "¿Qué tipo de IVA aplico?", "acceptedAnswer": {"@type": "Answer", "text": "El general es el 21%; el reducido, 10%; el superreducido, 4%. Algunas actividades están exentas (por ejemplo, ciertas sanitarias o educativas). Si dudas, consulta con tu asesor."}}, {"@type": "Question", "name": "¿Sirve esta herramienta para Verifactu?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es un generador de facturas en PDF. Según el Real Decreto-ley 43/2026, autónomos y empresas deberán usar un sistema de facturación adaptado (Verifactu) antes del 6 de octubre de 2028. Hasta entonces puedes seguir emitiendo facturas en PDF."}}]}</script>
+<style>
+#inv{font-size:.95rem}.inv-head{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}.inv-title{font-size:1.6rem;font-weight:800;letter-spacing:.05em;color:var(--brand)}
+.inv-from{text-align:right}.inv-to{margin:1rem 0;padding:.7rem;border:1px solid var(--line);border-radius:8px}.inv-lines{margin:.5rem 0}.inv-tot{max-width:340px;margin-left:auto}
+#lines input{padding:.45rem}
+@media print{@page{margin:16mm}body{background:#fff;font-size:12pt}header.top,footer,.noprint,.hero,#gracias{display:none!important}.card{border:0;box-shadow:none;padding:0;margin:0}main.wrap{max-width:none;padding:0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">🧾 Factura Gratis</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Gratis · Sin registro</span>
+<h1>Generador de facturas gratis</h1>
+<p class="lead">Crea una factura profesional con IVA y retención de IRPF en un minuto y descárgala en PDF. Sin registro y sin marcas de agua.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<div class="ad-slot noprint" data-slot="top"></div>
+<section class="card noprint">
+<h2>1. Tus datos y los del cliente</h2>
+<div class="grid">
+<div><label for="em-n">Tu nombre o empresa</label><input id="em-n" data-k="em-n" placeholder="María López García"></div>
+<div><label for="em-nif">Tu NIF</label><input id="em-nif" data-k="em-nif" placeholder="12345678Z"></div>
+<div><label for="em-d">Tu dirección</label><input id="em-d" data-k="em-d" placeholder="C/ Mayor 1, 28001 Madrid"></div>
+<div><label for="em-e">Email / teléfono (opcional)</label><input id="em-e" data-k="em-e"></div>
+<div><label for="cl-n">Cliente</label><input id="cl-n" data-k="cl-n" placeholder="Empresa Cliente SL"></div>
+<div><label for="cl-nif">NIF del cliente</label><input id="cl-nif" data-k="cl-nif" placeholder="B12345678"></div>
+<div><label for="cl-d">Dirección del cliente</label><input id="cl-d" data-k="cl-d"></div>
+</div>
+<h2>2. Factura</h2>
+<div class="grid">
+<div><label for="num">Número de factura</label><input id="num" data-k="num" value="2026-001"></div>
+<div><label for="fec">Fecha</label><input id="fec" type="date"></div>
+<div><label for="iva">IVA</label><select id="iva" data-k="iva"><option value="21">21%</option><option value="10">10%</option><option value="4">4%</option><option value="0">0% / exento</option></select></div>
+<div><label for="irpf">Retención IRPF</label><select id="irpf" data-k="irpf"><option value="0">Sin retención</option><option value="15">15%</option><option value="7">7% (nuevos autónomos)</option></select></div>
+</div>
+<h2>3. Conceptos</h2>
+<div class="table-scroll"><table id="lines"><thead><tr><th>Concepto</th><th style="width:90px">Cant.</th><th style="width:120px">Precio (€)</th><th style="width:40px"></th></tr></thead><tbody></tbody></table></div>
+<div class="row-actions"><button class="secondary" type="button" id="add">+ Añadir concepto</button></div>
+<div><label for="notas" style="margin-top:1rem">Notas / forma de pago (opcional)</label><textarea id="notas" data-k="notas" rows="2" placeholder="Transferencia a ES00 0000 0000 0000 0000 0000"></textarea></div>
+<div class="row-actions"><button type="button" id="pdf">Descargar PDF</button><button class="secondary" type="button" id="nueva">Nueva factura (siguiente número)</button></div>
+</section>
+
+<section class="card" id="preview-wrap">
+<h2 class="noprint">Vista previa</h2>
+<div id="inv">
+<div class="inv-head"><div><div class="inv-title">FACTURA</div><div>Nº <b id="p-num"></b></div><div>Fecha: <b id="p-fec"></b></div></div><div class="inv-from"><b id="p-em-n"></b><br><span id="p-em-nif"></span><br><span id="p-em-d"></span><br><span id="p-em-e"></span></div></div>
+<div class="inv-to"><div class="muted">Facturar a</div><b id="p-cl-n"></b><br><span id="p-cl-nif"></span><br><span id="p-cl-d"></span></div>
+<table class="inv-lines"><thead><tr><th>Concepto</th><th class="num">Cant.</th><th class="num">Precio</th><th class="num">Importe</th></tr></thead><tbody id="p-lines"></tbody></table>
+<div class="inv-tot kv"><div>Base imponible</div><div id="p-base"></div><div id="p-iva-l">IVA</div><div id="p-iva"></div><div id="p-irpf-l">Retención IRPF</div><div id="p-irpf"></div><div><b>TOTAL</b></div><div><b id="p-total"></b></div></div>
+<p id="p-notas" class="muted"></p>
+</div>
+</section>
+
+<section class="card noprint" data-aff-block>
+<h2>¿Facturas cada mes? Automatízalo</h2>
+<p>Un programa de facturación te ahorra tiempo con los trimestrales (modelos 303 y 130) y estará preparado para Verifactu.</p>
+<ul class="aff-list">
+<li><a data-aff="facturacion">Programa de facturación para autónomos (prueba gratis) →</a></li>
+<li><a data-aff="gestoria">Gestoría online: olvídate de los impuestos →</a></li>
+</ul>
+<p class="disclosure">Enlaces de afiliado: podemos recibir una comisión sin coste para ti.</p>
+</section>
+
+<section class="cta noprint" data-lead-box>
+<h2>¿Quieres que un asesor te lleve las facturas e impuestos?</h2>
+<p>Déjanos tu email y te enviamos opciones de gestoría para autónomos sin compromiso.</p>
+<form data-lead><div class="grid"><div><label for="l-email">Email</label><input id="l-email" name="email" type="email" required></div><div><label for="l-act">Tu actividad</label><input id="l-act" name="actividad"></div></div>
+<input type="hidden" name="origen" value="generador-facturas">
+<p><label><input type="checkbox" required style="width:auto"> Acepto la <a href="privacidad.html" style="color:#fff">política de privacidad</a>.</label></p>
+<button type="submit">Quiero información</button></form>
+</section>
+
+<div class="ad-slot noprint" data-slot="mid"></div>
+
+<section class="card noprint">
+<h2>Cómo hacer una factura como autónomo</h2>
+<p>Una factura completa en España debe incluir: <strong>número y serie</strong> correlativos, <strong>fecha</strong>, los datos fiscales (nombre, NIF y domicilio) de quien emite y de quien recibe, la <strong>descripción</strong> de lo facturado, la <strong>base imponible</strong>, el <strong>tipo y la cuota de IVA</strong> y, si eres profesional y facturas a otra empresa o autónomo, la <strong>retención de IRPF</strong>.</p>
+<p>El total a cobrar es: base imponible + IVA − retención de IRPF. Con esta herramienta solo tienes que rellenar los campos: los cálculos y el formato se hacen solos, y tus datos de emisor se recuerdan para la próxima vez (en tu propio navegador).</p>
+<div class="note">Verifactu: el Real Decreto-ley 43/2026 aplaza la obligación de usar sistemas de facturación adaptados hasta antes del <strong>6 de octubre de 2028</strong> para autónomos y empresas.</div>
+</section>
+<div class="noprint"><section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Es realmente gratis?</summary><p>Sí. Puedes crear y descargar todas las facturas que quieras sin registrarte. Los datos se guardan solo en tu navegador para que no tengas que volver a escribirlos.</p></details><details><summary>¿Cómo descargo la factura en PDF?</summary><p>Pulsa «Descargar PDF» y en el cuadro de impresión elige «Guardar como PDF» como destino.</p></details><details><summary>¿Qué datos debe tener una factura en España?</summary><p>Número y serie, fecha de expedición, nombre o razón social, NIF y domicilio del emisor y del destinatario, descripción de las operaciones, base imponible, tipo y cuota de IVA, y la fecha de la operación si es distinta de la de expedición (Real Decreto 1619/2012).</p></details><details><summary>¿Cuándo tengo que aplicar retención de IRPF?</summary><p>Los profesionales (actividades del IAE de profesionales) aplican un 15% de retención cuando facturan a empresas o autónomos, o un 7% durante el año de alta y los dos siguientes. A particulares no se aplica retención.</p></details><details><summary>¿Qué tipo de IVA aplico?</summary><p>El general es el 21%; el reducido, 10%; el superreducido, 4%. Algunas actividades están exentas (por ejemplo, ciertas sanitarias o educativas). Si dudas, consulta con tu asesor.</p></details><details><summary>¿Sirve esta herramienta para Verifactu?</summary><p>No. Es un generador de facturas en PDF. Según el Real Decreto-ley 43/2026, autónomos y empresas deberán usar un sistema de facturación adaptado (Verifactu) antes del 6 de octubre de 2028. Hasta entonces puedes seguir emitiendo facturas en PDF.</p></details></section></div>
+
+</main>
+<footer><div class="wrap">
+<p>Herramienta gratuita e informativa. No sustituye el asesoramiento profesional. Los cálculos se hacen en tu navegador: no guardamos tus datos.</p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
